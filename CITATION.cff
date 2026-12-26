@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Resonance fitting and Q extraction"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Kalashnikov"
+        given-names: "D. A."
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Hu"
+        given-names: "T."
+      - family-names: "Lim"
+        given-names: "N."
+      - family-names: "Leong"
+        given-names: "V."
+      - family-names: "Png"
+        given-names: "C. E."
+      - family-names: "Krivitsky"
+        given-names: "L. A."
+    title: "Tuning of Silicon Nitride Micro-Cavities by Controlled Nanolayer Deposition"
+    journal: "Scientific Reports"
+    volume: 12
+    start: "15074"
+    year: 2022
+    doi: "10.1038/s41598-022-19255-9"
